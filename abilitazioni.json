@@ -3,5 +3,18 @@
         "attivo": true,
         "ruolo": "ADMIN",
         "nota": "Michele - Postazione Completa"
+    },
+    "AABBCCDD-1122-3344-5566-778899001122": {
+        "attivo": true,
+        "ruolo": "OPERATORE_MST",
+        "nota": "Collega Operativo"
+    },
+    "FFEEDDCC-9988-7766-5544-332211009988": {
+        "attivo": true,
+        "ruolo": "COMMENTATORE",
+        "permessi_extra": {
+            "tab_ticket": true
+        },
+        "nota": "Commentatore con accesso extra ai Ticket"
     }
 }
