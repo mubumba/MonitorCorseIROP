@@ -9,6 +9,16 @@
         "ruolo": "OPERATORE_MST",
         "nota": "Collega Operativo"
     },
+    "CADD10D8-62E2-4799-B967-B4BB3F05DE68": {
+        "attivo": true,
+        "ruolo": "OPERATORE_MST",
+        "nota": "Simone - Collega Operativo"
+    },
+    "9F8B97EE-5B07-4D40-A7E7-DB52A100B299": {
+        "attivo": true,
+        "ruolo": "OPERATORE_MST",
+        "nota": "Karina - Collega Operativo"
+    },
     "FFEEDDCC-9988-7766-5544-332211009988": {
         "attivo": true,
         "ruolo": "COMMENTATORE",
