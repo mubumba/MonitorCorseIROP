@@ -19,6 +19,11 @@
         "ruolo": "ADMIN",
         "nota": "Karina - Collega Operativo"
     },
+    "89AFE517-B332-4E0C-A3C0-0412E2F87462": {
+        "attivo": true,
+        "ruolo": "ADMIN",
+        "nota": "Giuseppe - Collega Operativo"
+    },
     "FFEEDDCC-9988-7766-5544-332211009988": {
         "attivo": true,
         "ruolo": "COMMENTATORE",
